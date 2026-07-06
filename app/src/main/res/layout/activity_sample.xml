@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AOP Log Demo"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="点击按钮 → Logcat 过滤 &quot;AopLog&quot; 查看输出"
+            android:textSize="13sp"
+            android:textColor="#888888"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_query"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="1. 普通查询（有参数 + 返回值）" />
+
+        <Button
+            android:id="@+id/btn_slow_query"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="2. 慢查询（150ms，观察 🐢 标记）" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="3. 保存操作（void 无返回值）" />
+
+        <Button
+            android:id="@+id/btn_exception"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="4. 触发异常（观察 ✖ THROW 输出）" />
+
+        <Button
+            android:id="@+id/btn_static"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="5. 静态方法（instance=null）" />
+
+        <Button
+            android:id="@+id/btn_annotation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="6. @LogTrace 注解匹配" />
+
+        <Button
+            android:id="@+id/btn_chain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="7. 调用链 step1→step2→step3→repo" />
+
+        <Button
+            android:id="@+id/btn_batch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAllCaps="false"
+            android:text="8. 连续 5 次批量调用" />
+
+    </LinearLayout>
+
+</ScrollView>
