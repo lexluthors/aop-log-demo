@@ -51,13 +51,12 @@ aopLog {
     // ─── 切点匹配规则（三种方式可同时使用） ───
 
     // 方式一：注解匹配 — 方法上加 @LogTrace 注解的才会被插桩
-    matchAnnotations = listOf("com.mimo.aoplog.runtime.LogTrace")
+    matchAnnotations = listOf()
 
     // 方式二：Pattern 匹配 — 通配符规则
     matchPatterns = listOf(
-        "com.example.demo.sample.*.*",     // sample 包下所有类的所有方法
+        "com.example.demo.sample.SampleActivity.onCreate",
     )
-
     // 方式三：类名精确匹配（取消注释启用）
     // matchClasses = listOf("com.example.demo.sample.SampleRepository")
 
